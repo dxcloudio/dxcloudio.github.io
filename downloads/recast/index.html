@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>QK Recast Dev test build</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --card: #f5f5f7; --accent: #0a66d8; --accent-fg: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --fg: #f5f5f7; --muted: #a1a1a6; --card: #1c1c1e; --accent: #2f8cff; --accent-fg: #ffffff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 32px 16px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .card { background: var(--card); border-radius: 14px; padding: 20px; margin-bottom: 16px; }
+  .card h2 { font-size: 18px; margin: 0 0 12px; }
+  .button { display: block; text-align: center; background: var(--accent); color: var(--accent-fg); text-decoration: none; font-weight: 600; padding: 14px; border-radius: 10px; }
+  .note { color: var(--muted); font-size: 14px; margin: 12px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>QK Recast Dev</h1>
+  <p class="meta">Test build 0.1.72 (build 72) &middot; 2026-12-11</p>
+
+  <section class="card">
+    <h2>iPhone</h2>
+    <a class="button" href="itms-services://?action=download-manifest&amp;url=https://dxcloudio.github.io/downloads/recast/manifest.plist">Install on iPhone</a>
+    <p class="note">Open this page in Safari on the iPhone. It only installs on iPhones registered for GT-tronics testing. After it installs, open the app from the home screen.</p>
+  </section>
+
+  <section class="card">
+    <h2>Android</h2>
+    <a class="button" href="https://github.com/dxcloudio/dxcloudio.github.io/releases/download/recast-0.1.72/QKRecastDev-0.1.72-arm64-v8a.apk">Download for Android</a>
+    <p class="note">Open the downloaded file to install it. Android may ask you to allow installs from your browser first.</p>
+  </section>
+</main>
+</body>
+</html>
